@@ -16,6 +16,9 @@ import com.example.modifierdemo.ui.theme.ModifierDemoTheme
 import androidx.compose.foundation.border
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.layout.layout // для offset (можно использовать Modifier.offset)
+import androidx.compose.foundation.layout.offset
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -39,6 +42,8 @@ fun Greeting(name: String) {
             .size(200.dp)
             .clip(RoundedCornerShape(16.dp))   // Закругление углов
             .border(4.dp, Color.Red)            // Рамка 4dp красного цвета
+            .rotate(15f)                     // Поворот на 15 градусов
+            .offset(x = 20.dp, y = 10.dp)   // Смещение вправо и вниз
     )
 }
 
