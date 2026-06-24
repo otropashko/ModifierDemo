@@ -27,7 +27,10 @@ class MainActivity : ComponentActivity() {
 fun Greeting(name: String) {
     Text(
         text = "Hello $name!",
-        modifier = Modifier.padding(16.dp)   // Добавлен отступ 16 dp
+        modifier = Modifier
+            .padding(16.dp)
+            .background(Color.Cyan)        // Цвет фона
+            .size(200.dp)
     )
 }
 
